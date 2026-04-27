@@ -1,0 +1,19 @@
+{
+  "dataset_path": "/home/teaching/Documents/Edge_Face_P05/bob.paper.tbiom2023_edgeface-master/combined_minor_major_knuckle",
+  "batch_size": 32,
+  "validation_split": 0.2,
+  "test_split": 0.2,
+  "model_name": "edgeface_s_gamma_05",
+  "embedding_dim": 512,
+  "dropout_rate": 0.1,
+  "num_epochs": 100,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "patience": 15,
+  "alpha": 0.7,
+  "beta": 0.3,
+  "margin": 0.5,
+  "save_dir": "checkpoints",
+  "log_dir": "training_logs",
+  "results_dir": "results"
+}

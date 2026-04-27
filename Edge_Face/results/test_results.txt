@@ -1,0 +1,12 @@
+================================================================================
+EDGEFACE FINE-TUNING TEST RESULTS
+================================================================================
+Generated on: 2025-07-01 10:39:22
+
+TEST PERFORMANCE:
+----------------------------------------
+Test Loss: 4.5324
+Test Accuracy: 97.84%
+
+NOTE: These results are obtained from the best model
+(based on early stopping criteria during training)
